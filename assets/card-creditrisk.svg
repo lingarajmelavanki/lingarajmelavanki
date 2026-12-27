@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-label="Credit Card Default Risk Dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141422"/>
+      <stop offset="100%" stop-color="#1f1a18"/>
+    </linearGradient>
+    <linearGradient id="strip" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="897" height="173" rx="14" fill="url(#bg)" stroke="#3f3326" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="6" height="173" rx="3" fill="url(#strip)"/>
+
+  <!-- Category tag -->
+  <rect x="30" y="22" width="154" height="22" rx="11" fill="#78350f" fill-opacity="0.55" stroke="#f59e0b" stroke-opacity="0.5"/>
+  <text x="107" y="37" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#fde68a">DATA ANALYTICS</text>
+
+  <!-- Right badge -->
+  <rect x="742" y="22" width="128" height="22" rx="11" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.45"/>
+  <text x="806" y="37" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#fde68a">30K CLIENTS</text>
+
+  <!-- Title -->
+  <text x="30" y="80" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="28" font-weight="800" fill="#f8fafc">Credit Card Default Risk Dashboard</text>
+
+  <!-- Description -->
+  <text x="30" y="108" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" fill="#94a3b8">
+    Spend and default risk profiling on 30,000 UCI credit card clients to identify high-risk
+  </text>
+  <text x="30" y="128" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14" fill="#94a3b8">
+    customer segments using payment history, credit limits, and demographic insights.
+  </text>
+
+  <!-- Tech pills -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="11">
+    <rect x="30" y="140" width="82" height="24" rx="6" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="71" y="156" text-anchor="middle" fill="#fde68a">Python</text>
+
+    <rect x="120" y="140" width="82" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="161" y="156" text-anchor="middle" fill="#bae6fd">Pandas</text>
+
+    <rect x="210" y="140" width="78" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.45"/>
+    <text x="249" y="156" text-anchor="middle" fill="#c7d2fe">NumPy</text>
+
+    <rect x="296" y="140" width="94" height="24" rx="6" fill="#0f172a" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="343" y="156" text-anchor="middle" fill="#a7f3d0">Power BI</text>
+  </g>
+</svg>
