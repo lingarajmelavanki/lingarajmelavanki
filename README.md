@@ -16,7 +16,7 @@
   <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="240px" alt="Coding animation" />
 </picture>
 
--  **Currently a 3rd year Computer Science Engineering student student at Dr. Ambedkar Institute of Technology** 
+-  **Currently a 3rd year CSE student student at Dr. Ambedkar Institute of Technology** 
 -  Passionate about **Full-Stack Development**, **Problem Solving**, and building **real-world projects**.
 -  Currently exploring **Java**, **JavaScript**, **Backend Development**, and **AI-powered applications**.
 -  Always learning, building, and improving **one commit at a time**.
