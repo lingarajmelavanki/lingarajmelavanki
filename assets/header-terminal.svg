@@ -78,7 +78,7 @@
     <text x="332" y="228" text-anchor="middle" fill="#a7f3d0">Backend Dev</text>
 
     <rect x="406" y="210" width="116" height="28" rx="7" fill="#0f172a" stroke="#f472b6" stroke-opacity="0.6" stroke-width="1"/>
-    <text x="464" y="228" text-anchor="middle" fill="#fbcfe8">AI Apps</text>
+    <text x="464" y="228" text-anchor="middle" fill="#fbcfe8">web Apps</text>
   </g>
 
   <!-- Bottom prompt with blinking cursor -->
