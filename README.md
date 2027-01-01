@@ -9,8 +9,7 @@
 </p>
 
 <!-- Minimal Profile Counter & Quick Links -->
-<p align="center">
-  
+<p align="center">  
   &nbsp;&nbsp;
   <a href="https://personal-portfolio-seven-ochre-10.vercel.app"><strong>Portfolio</strong></a>
   &nbsp;•&nbsp;
