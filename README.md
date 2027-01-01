@@ -10,7 +10,7 @@
 
 <!-- Minimal Profile Counter & Quick Links -->
 <p align="center">
- // <img src="https://komarev.com/ghpvc/?username=lingarajmelavanki&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile views" height="22" />//
+  
   &nbsp;&nbsp;
   <a href="https://personal-portfolio-seven-ochre-10.vercel.app"><strong>Portfolio</strong></a>
   &nbsp;•&nbsp;
